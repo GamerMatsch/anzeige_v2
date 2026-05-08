@@ -235,7 +235,7 @@ function showText(){
   burst();
 
   editor.classList.add('hidden'); editorOpen=false;
-  hint.style.opacity='1'; setTimeout(()=>hint.style.opacity='0',3200);
+  hint.style.opacity='1'; setTimeout(()=>hint.style.opacity='1',3200);
 }
 
 function burst(){
