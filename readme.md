@@ -6,13 +6,13 @@ Ein animiertes Fullscreen-Overlay für Streams, um schnell BRB-/Pausen-Texte mit
 
 ## Features
 
-- 🌌 **Animierter Aurora-Hintergrund** – sanft wandernde, farbige Glow-Orbs
-- ✨ **Partikelsystem** – aufsteigende Partikel mit Trail-Effekt, reagieren auf Mausbewegung
-- 💫 **Ripple-Animation** – Wellenimpuls beim Einblenden des Textes
-- 🎨 **Volle Farbanpassung** – Textfarbe, Helligkeit, Glow-Intensität sowie Partikelfarbe/Hue jeweils per Presets, Farbrad oder Slider
-- ⌨️ **Tastatursteuerung** – `Enter`/`Leertaste` öffnet den Editor, `Enter` zeigt den Text, `Escape` schließt den Editor
-- 📝 **Text-Presets** – schnelle Buttons für gängige Stream-Nachrichten (BRB, AFK, Technical issues, …)
-- 📱 **Responsive** – passt sich per `clamp()` an jede Bildschirmgröße an
+- **Animierter Aurora-Hintergrund** – sanft wandernde, farbige Glow-Orbs
+- **Partikelsystem** – aufsteigende Partikel mit Trail-Effekt, reagieren auf Mausbewegung
+- **Ripple-Animation** – Wellenimpuls beim Einblenden des Textes
+- **Volle Farbanpassung** – Textfarbe, Helligkeit, Glow-Intensität sowie Partikelfarbe/Hue jeweils per Presets, Farbrad oder Slider
+- **Tastatursteuerung** – `Enter`/`Leertaste` öffnet den Editor, `Enter` zeigt den Text, `Escape` schließt den Editor
+- **Text-Presets** – schnelle Buttons für gängige Stream-Nachrichten (BRB, AFK, Technical issues, …)
+- **Responsive** – passt sich per `clamp()` an jede Bildschirmgröße an
 
 ## Dateien
 
@@ -61,4 +61,5 @@ Reines Vanilla JavaScript, HTML & CSS – keine externen Abhängigkeiten außer 
 
 ---
 
-made by matschreal
+## Please Note
+The JavaScript part is coded by AI. The rest by my fingers ;)
